@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <!-- Clean matte charcoal background -->
+  <rect width="1200" height="320" fill="#101012"/>
+  <rect x="1" y="1" width="1198" height="318" fill="none" stroke="#26262C" stroke-width="2"/>
+
+  <!-- Subtle architectural frame lines -->
+  <g stroke="#1E1E24" stroke-width="1">
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="160" y1="0" x2="160" y2="320"/>
+    <line x1="1040" y1="0" x2="1040" y2="320"/>
+  </g>
+
+  <!-- Right-side subtle viewfinder graphic -->
+  <g transform="translate(830, 62)" opacity="0.9">
+    <rect x="0" y="0" width="280" height="196" rx="12" fill="#141417" stroke="#2C2C33" stroke-width="2"/>
+    <rect x="18" y="18" width="244" height="128" rx="6" fill="#0B0B0D" stroke="#25252B" stroke-width="1.5"/>
+    <!-- Viewfinder crop box inside screen -->
+    <g fill="none" stroke="#ECECEE" stroke-width="2.5" stroke-linecap="round">
+      <path d="M54 62V46h16"/>
+      <path d="M210 46h16v16"/>
+      <path d="M226 102v16h-16"/>
+      <path d="M70 118H54v-16"/>
+    </g>
+    <circle cx="140" cy="82" r="11" fill="#E5484D"/>
+    <!-- Bottom transport bar mockup -->
+    <circle cx="34" cy="170" r="6" fill="#E5484D"/>
+    <rect x="50" y="166" width="54" height="8" rx="4" fill="#2A2A32"/>
+    <rect x="196" y="164" width="66" height="12" rx="4" fill="#232329"/>
+  </g>
+
+  <!-- Logo Mark -->
+  <g transform="translate(76, 98)">
+    <rect x="0" y="0" width="124" height="124" rx="28" fill="#141417" stroke="#303038" stroke-width="2.5"/>
+    <g fill="none" stroke="#ECECEE" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 48v-11a6 6 0 0 1 6-6h11"/>
+      <path d="M76 31h11a6 6 0 0 1 6 6v11"/>
+      <path d="M93 76v11a6 6 0 0 1-6 6H76"/>
+      <path d="M48 93H37a6 6 0 0 1-6-6V76"/>
+    </g>
+    <circle cx="62" cy="62" r="16" fill="#E5484D"/>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <text x="230" y="156" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#ECECEE">EG<tspan font-weight="400" fill="#A1A1AA">Capture</tspan></text>
+  <text x="233" y="192" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500" letter-spacing="0.4" fill="#7D7D87">Clean screen region capture, scene compositor, and live streaming.</text>
+
+  <!-- Subtle spec tags -->
+  <g transform="translate(233, 212)">
+    <rect x="0" y="0" width="94" height="24" rx="5" fill="#18181C" stroke="#2B2B32"/>
+    <text x="47" y="16" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#A1A1AA">REGION CROP</text>
+
+    <rect x="104" y="0" width="84" height="24" rx="5" fill="#18181C" stroke="#2B2B32"/>
+    <text x="146" y="16" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#A1A1AA">60FPS MP4</text>
+
+    <rect x="198" y="0" width="76" height="24" rx="5" fill="#18181C" stroke="#2B2B32"/>
+    <text x="236" y="16" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#A1A1AA">RTMP LIVE</text>
+  </g>
+</svg>
